@@ -1,0 +1,501 @@
+Donor_Name,Contact_Number,Donor_Location,Food_Category,Food_Type,Storage_Type,Quantity_kg,Temperature_C,Humidity_Percent,Hours_Since_Prep,Expiry_Time_Remaining_hrs
+Anita Desai,9634895718,Chennai,Cooked Meal,Khichdi,Refrigerated,41.8,10.6,93.8,5.4,31.0
+Kavya Reddy,9299900595,Chennai,Bakery Items,Cookies,Frozen,42.4,2.5,59.3,21.0,92.8
+Sunita Kapoor,9962061404,Bangalore,Raw Vegetables,Tomatoes and Onions,Frozen,15.0,2.6,63.4,18.9,84.2
+Amit Verma,9887846414,Pune,Dairy Products,Buttermilk,Refrigerated,23.7,35.2,94.3,18.0,10.8
+Kavya Reddy,9227521863,Mumbai,Cooked Meal,Poha,Open Air,22.5,31.3,45.1,13.5,0.0
+Deepa Nair,9523734972,Chennai,Raw Vegetables,Tomatoes and Onions,Frozen,11.7,16.2,91.3,5.9,85.8
+Kavya Reddy,9515968276,Kolkata,Packaged Food,Dry Fruits,Refrigerated,20.4,29.9,32.8,10.2,92.1
+Priya Sharma,9770094950,Delhi,Cooked Meal,Dal and Roti,Open Air,3.2,17.8,59.0,19.0,0.0
+Ramesh Patel,9941095289,Chennai,Cooked Meal,Rice and Curry,Open Air,14.6,40.1,34.6,0.8,0.7
+Sunita Kapoor,9769991378,Delhi,Bakery Items,Cookies,Refrigerated,41.0,40.7,77.4,18.8,27.2
+Vikram Mehta,9529389014,Chennai,Packaged Food,Namkeen,Open Air,14.9,17.7,69.5,5.8,64.6
+Rekha Shah,9349467210,Mumbai,Cooked Meal,Rice and Curry,Frozen,41.1,36.2,75.9,3.5,74.9
+Suresh Kumar,9998717130,Hyderabad,Raw Vegetables,Leafy Greens,Refrigerated,27.0,32.9,54.3,2.8,35.5
+Kavya Reddy,9598972759,Chennai,Raw Vegetables,Root Vegetables,Open Air,44.1,14.4,54.0,0.7,11.9
+Meera Nair,9459525748,Kolkata,Packaged Food,Dry Fruits,Frozen,29.2,11.3,32.9,12.6,145.5
+Arjun Singh,9534285667,Chennai,Cooked Meal,Upma,Refrigerated,2.5,20.3,52.7,5.2,27.6
+Meera Nair,9713608295,Pune,Cooked Meal,Rice and Curry,Refrigerated,34.1,33.3,90.4,23.7,10.3
+Priya Sharma,9993664919,Mumbai,Cooked Meal,Upma,Open Air,3.2,40.4,54.6,13.8,0.0
+Priya Sharma,9748061058,Kolkata,Raw Vegetables,Root Vegetables,Open Air,23.1,32.5,84.0,3.3,0.0
+Rohit Joshi,9188409749,Surat,Packaged Food,Biscuits,Refrigerated,46.5,36.2,84.8,16.5,77.7
+Deepa Nair,9342285876,Kolkata,Cooked Meal,Upma,Refrigerated,9.1,26.1,54.3,21.5,16.5
+Deepa Nair,9454088427,Pune,Bakery Items,Bread,Refrigerated,20.1,35.4,71.1,17.9,34.3
+Ramesh Patel,9909827741,Hyderabad,Raw Vegetables,Mixed Vegetables,Refrigerated,36.8,33.4,36.2,1.8,38.4
+Amit Verma,9103344769,Mumbai,Cooked Meal,Dal and Roti,Refrigerated,44.2,17.1,36.7,21.5,19.4
+Suresh Kumar,9880932287,Surat,Cooked Meal,Upma,Open Air,33.9,24.1,33.2,19.1,0.0
+Pooja Iyer,9887716372,Pune,Cooked Meal,Khichdi,Refrigerated,13.7,34.2,67.8,3.8,27.5
+Kavya Reddy,9604579232,Pune,Bakery Items,Cakes,Frozen,34.1,3.8,57.7,1.2,107.6
+Meera Nair,9332968651,Ahmedabad,Raw Fruits,Bananas,Refrigerated,15.5,34.3,65.6,13.4,30.6
+Arjun Singh,9579546681,Mumbai,Raw Fruits,Bananas,Refrigerated,36.2,9.1,63.9,3.7,45.6
+Priya Sharma,9206328085,Kolkata,Packaged Food,Noodles,Open Air,47.7,22.6,52.8,20.0,53.5
+Priya Sharma,9130349564,Delhi,Raw Vegetables,Tomatoes and Onions,Refrigerated,36.3,34.3,74.0,8.6,28.1
+Ramesh Patel,9881447915,Hyderabad,Packaged Food,Dry Fruits,Refrigerated,43.3,12.2,79.3,21.9,83.3
+Arjun Singh,9199052376,Delhi,Cooked Meal,Rice and Curry,Frozen,1.1,11.8,31.0,13.6,79.7
+Manoj Tiwari,9277077808,Kolkata,Raw Fruits,Citrus Fruits,Refrigerated,36.2,18.1,43.5,4.4,45.5
+Arjun Singh,9206406362,Kolkata,Cooked Meal,Rice and Curry,Frozen,41.6,37.8,76.4,3.4,73.8
+Ramesh Patel,9580404538,Mumbai,Cooked Meal,Dal and Roti,Refrigerated,3.0,2.0,55.1,13.8,28.4
+Priya Sharma,9743647998,Kolkata,Raw Vegetables,Tomatoes and Onions,Open Air,43.7,38.1,73.1,18.3,0.0
+Suresh Kumar,9699121577,Ahmedabad,Cooked Meal,Rice and Curry,Refrigerated,13.6,8.2,52.6,18.8,20.1
+Sunita Kapoor,9300427519,Surat,Cooked Meal,Poha,Open Air,33.6,41.6,55.4,6.6,0.0
+Sunita Kapoor,9281009883,Kolkata,Raw Vegetables,Leafy Greens,Open Air,40.2,40.2,40.3,4.9,5.3
+Ramesh Patel,9599770319,Delhi,Bakery Items,Bread,Frozen,33.5,21.8,46.8,0.4,103.9
+Arjun Singh,9985063869,Kolkata,Cooked Meal,Biryani,Refrigerated,5.5,22.5,69.4,16.3,19.2
+Kavya Reddy,9489151677,Ahmedabad,Cooked Meal,Khichdi,Refrigerated,30.2,21.3,58.2,1.8,33.4
+Ramesh Patel,9251079598,Chennai,Packaged Food,Biscuits,Open Air,27.9,27.4,80.3,10.1,59.0
+Suresh Kumar,9608464061,Chennai,Dairy Products,Curd / Yogurt,Refrigerated,45.1,5.6,85.4,14.4,25.7
+Ramesh Patel,9957592370,Pune,Raw Vegetables,Root Vegetables,Open Air,20.8,3.3,65.2,22.5,0.0
+Anita Desai,9668919915,Hyderabad,Raw Vegetables,Leafy Greens,Open Air,16.7,4.3,79.3,7.5,8.8
+Deepa Nair,9161136438,Bangalore,Raw Fruits,Apples,Refrigerated,37.7,19.8,49.9,6.0,41.7
+Meera Nair,9496917567,Surat,Cooked Meal,Dal and Roti,Open Air,21.2,13.0,57.0,15.7,0.0
+Arjun Singh,9299502978,Jaipur,Bakery Items,Pastries,Refrigerated,32.7,26.9,76.3,14.9,37.4
+Amit Verma,9572190436,Pune,Dairy Products,Curd / Yogurt,Open Air,32.7,41.7,55.1,8.0,0.0
+Rohit Joshi,9561901618,Hyderabad,Cooked Meal,Biryani,Open Air,44.5,17.5,68.3,22.3,0.0
+Rekha Shah,9874414982,Chennai,Cooked Meal,Rice and Curry,Open Air,30.3,25.0,42.0,20.3,0.0
+Rohit Joshi,9832395540,Delhi,Bakery Items,Cookies,Refrigerated,25.6,18.6,69.0,5.4,48.5
+Arjun Singh,9961137736,Jaipur,Raw Fruits,Mangoes,Refrigerated,7.8,35.9,86.0,5.7,34.8
+Amit Verma,9379394470,Hyderabad,Raw Fruits,Mangoes,Refrigerated,6.7,38.1,86.5,12.3,26.9
+Pooja Iyer,9156972561,Hyderabad,Packaged Food,Canned Goods,Refrigerated,8.6,37.1,77.1,18.6,79.3
+Suresh Kumar,9954206851,Pune,Raw Fruits,Mangoes,Refrigerated,9.4,41.0,78.5,1.1,34.4
+Anita Desai,9925500248,Jaipur,Bakery Items,Pastries,Open Air,32.3,3.1,66.3,16.6,17.0
+Anita Desai,9371820813,Mumbai,Bakery Items,Cakes,Refrigerated,37.3,35.6,68.0,15.6,33.4
+Rekha Shah,9350814705,Bangalore,Dairy Products,Buttermilk,Frozen,27.0,32.1,38.7,5.6,80.5
+Priya Sharma,9681609465,Mumbai,Raw Fruits,Bananas,Refrigerated,41.6,11.1,58.9,16.4,34.5
+Meera Nair,9334564360,Jaipur,Dairy Products,Paneer,Refrigerated,49.6,40.3,59.3,22.6,11.5
+Sunita Kapoor,9168574553,Mumbai,Packaged Food,Canned Goods,Frozen,41.2,7.9,92.3,1.1,151.5
+Vikram Mehta,9519498548,Ahmedabad,Raw Fruits,Citrus Fruits,Refrigerated,35.0,29.2,58.0,7.7,37.4
+Suresh Kumar,9891274835,Chennai,Cooked Meal,Rice and Curry,Open Air,27.1,11.0,65.7,10.5,0.0
+Rekha Shah,9916698734,Ahmedabad,Dairy Products,Milk,Refrigerated,23.0,19.3,64.7,21.6,18.8
+Vikram Mehta,9887110843,Kolkata,Dairy Products,Milk,Refrigerated,5.1,30.8,71.4,23.1,13.2
+Manoj Tiwari,9624150214,Mumbai,Raw Fruits,Mangoes,Refrigerated,20.6,24.5,78.6,10.7,33.1
+Vikram Mehta,9572432043,Kolkata,Dairy Products,Curd / Yogurt,Refrigerated,45.6,19.1,44.6,18.0,22.0
+Arjun Singh,9457319431,Delhi,Packaged Food,Namkeen,Refrigerated,40.6,15.1,64.4,12.8,91.9
+Rekha Shah,9247697582,Surat,Cooked Meal,Khichdi,Refrigerated,11.6,35.6,83.7,12.9,17.6
+Rohit Joshi,9844595490,Delhi,Cooked Meal,Dal and Roti,Refrigerated,23.9,7.8,60.1,6.7,32.4
+Rohit Joshi,9784275917,Jaipur,Cooked Meal,Poha,Frozen,41.0,19.2,48.1,5.2,84.9
+Sunita Kapoor,9705850704,Hyderabad,Raw Vegetables,Mixed Vegetables,Refrigerated,4.3,38.2,72.6,6.9,24.2
+Rekha Shah,9137709731,Chennai,Cooked Meal,Rice and Curry,Open Air,20.0,35.8,83.5,13.4,0.0
+Arjun Singh,9882698033,Mumbai,Raw Fruits,Mixed Fruits,Refrigerated,42.7,18.0,34.1,0.7,46.5
+Vikram Mehta,9798027879,Pune,Raw Vegetables,Mixed Vegetables,Open Air,20.8,32.5,80.5,21.8,0.0
+Amit Verma,9123027075,Surat,Packaged Food,Biscuits,Refrigerated,4.8,34.9,83.4,3.8,91.4
+Manoj Tiwari,9365047041,Bangalore,Raw Vegetables,Tomatoes and Onions,Refrigerated,27.6,37.6,60.0,5.3,30.3
+Pooja Iyer,9852288765,Bangalore,Packaged Food,Canned Goods,Open Air,43.2,23.8,93.9,12.4,59.0
+Deepa Nair,9186191493,Bangalore,Raw Vegetables,Root Vegetables,Refrigerated,29.9,10.2,81.1,17.0,29.2
+Kavya Reddy,9993102645,Mumbai,Cooked Meal,Poha,Open Air,12.1,12.2,80.3,2.3,6.5
+Rohit Joshi,9300619113,Bangalore,Raw Vegetables,Tomatoes and Onions,Open Air,19.8,13.8,78.6,7.6,7.6
+Suresh Kumar,9390770691,Ahmedabad,Packaged Food,Biscuits,Refrigerated,23.1,25.8,39.8,23.2,81.2
+Amit Verma,9893943861,Surat,Raw Vegetables,Root Vegetables,Refrigerated,29.4,3.3,44.1,6.3,40.7
+Suresh Kumar,9234489564,Ahmedabad,Bakery Items,Bread,Frozen,38.2,27.4,60.2,7.5,94.0
+Priya Sharma,9496360081,Hyderabad,Cooked Meal,Poha,Refrigerated,5.8,16.6,47.2,20.1,21.1
+Rekha Shah,9207944665,Surat,Raw Vegetables,Leafy Greens,Refrigerated,44.6,13.8,57.0,1.2,40.9
+Ramesh Patel,9957937451,Ahmedabad,Bakery Items,Pastries,Refrigerated,1.6,37.2,87.8,11.2,34.3
+Kavya Reddy,9913891745,Surat,Raw Fruits,Mangoes,Open Air,19.1,20.4,83.6,9.1,7.4
+Rohit Joshi,9723415497,Hyderabad,Raw Vegetables,Root Vegetables,Frozen,2.3,5.8,71.0,7.6,91.7
+Manoj Tiwari,9722028733,Kolkata,Raw Fruits,Mangoes,Refrigerated,20.3,35.1,85.8,6.9,35.1
+Anita Desai,9858744035,Mumbai,Raw Fruits,Citrus Fruits,Refrigerated,26.8,3.9,80.9,2.2,50.3
+Rohit Joshi,9520477197,Mumbai,Packaged Food,Biscuits,Open Air,26.1,31.1,57.9,7.6,63.8
+Amit Verma,9838194223,Bangalore,Cooked Meal,Poha,Refrigerated,9.1,33.0,43.1,1.0,31.1
+Priya Sharma,9428740110,Delhi,Cooked Meal,Poha,Refrigerated,32.6,16.1,63.4,18.7,19.8
+Suresh Kumar,9480072391,Bangalore,Raw Fruits,Mangoes,Frozen,3.2,35.0,77.9,9.6,82.2
+Vikram Mehta,9402554573,Jaipur,Dairy Products,Curd / Yogurt,Open Air,38.3,22.6,58.4,10.7,0.0
+Anita Desai,9941739990,Ahmedabad,Raw Fruits,Bananas,Refrigerated,47.4,20.5,73.3,21.4,28.3
+Arjun Singh,9189482491,Surat,Cooked Meal,Upma,Frozen,17.6,3.8,36.1,15.8,78.9
+Meera Nair,9294249720,Delhi,Packaged Food,Noodles,Refrigerated,26.3,13.6,78.6,0.2,100.3
+Vikram Mehta,9423541287,Hyderabad,Packaged Food,Namkeen,Refrigerated,19.6,39.2,82.8,22.6,75.9
+Meera Nair,9506019796,Jaipur,Cooked Meal,Dal and Roti,Open Air,1.3,17.7,75.9,5.7,0.0
+Kavya Reddy,9695614415,Hyderabad,Raw Vegetables,Leafy Greens,Frozen,19.9,23.9,92.9,2.6,89.1
+Pooja Iyer,9191693393,Mumbai,Raw Fruits,Mixed Fruits,Open Air,39.8,23.3,83.7,18.4,0.0
+Ramesh Patel,9270476398,Mumbai,Raw Vegetables,Mixed Vegetables,Refrigerated,30.2,25.6,88.7,12.0,27.6
+Pooja Iyer,9438175028,Bangalore,Raw Vegetables,Leafy Greens,Refrigerated,6.0,4.5,90.7,10.4,34.0
+Anita Desai,9472593431,Ahmedabad,Cooked Meal,Upma,Open Air,42.5,16.5,82.1,6.0,2.2
+Sunita Kapoor,9558502041,Delhi,Cooked Meal,Upma,Refrigerated,27.0,30.9,73.8,13.1,16.9
+Anita Desai,9232862715,Chennai,Cooked Meal,Biryani,Open Air,42.2,10.0,30.4,6.6,10.8
+Pooja Iyer,9559708603,Jaipur,Bakery Items,Pastries,Open Air,29.4,10.1,60.3,21.6,9.3
+Rohit Joshi,9283378299,Jaipur,Dairy Products,Buttermilk,Refrigerated,28.4,2.4,67.1,5.2,37.6
+Amit Verma,9211665644,Bangalore,Raw Vegetables,Mixed Vegetables,Frozen,6.2,19.5,49.8,21.2,78.8
+Suresh Kumar,9705264936,Mumbai,Bakery Items,Cookies,Refrigerated,9.2,37.3,50.7,13.4,35.9
+Rohit Joshi,9298743196,Bangalore,Packaged Food,Dry Fruits,Refrigerated,48.6,4.1,92.5,19.9,87.1
+Rohit Joshi,9324184334,Surat,Raw Vegetables,Root Vegetables,Open Air,12.2,9.6,88.0,17.1,0.0
+Amit Verma,9809816108,Delhi,Raw Vegetables,Root Vegetables,Open Air,48.9,14.4,85.2,16.7,0.3
+Amit Verma,9420192576,Ahmedabad,Cooked Meal,Biryani,Open Air,27.1,31.3,56.4,7.8,0.0
+Kavya Reddy,9167157848,Kolkata,Cooked Meal,Dal and Roti,Open Air,7.7,27.6,30.9,5.6,2.2
+Vikram Mehta,9844753672,Pune,Raw Fruits,Apples,Refrigerated,5.9,18.6,35.2,5.1,45.4
+Sunita Kapoor,9195540567,Pune,Raw Fruits,Mangoes,Refrigerated,11.2,32.4,50.3,20.6,28.2
+Sunita Kapoor,9722261376,Bangalore,Cooked Meal,Upma,Refrigerated,46.4,26.4,31.0,19.7,22.8
+Rohit Joshi,9953477355,Surat,Bakery Items,Cakes,Open Air,21.3,37.8,31.1,10.6,12.3
+Meera Nair,9286780295,Delhi,Packaged Food,Canned Goods,Refrigerated,20.4,34.7,89.6,3.2,92.1
+Kavya Reddy,9123717335,Chennai,Cooked Meal,Rice and Curry,Frozen,16.3,12.1,75.9,9.2,83.0
+Rekha Shah,9160472382,Pune,Bakery Items,Pastries,Open Air,8.2,12.9,50.1,14.9,15.5
+Rekha Shah,9381154698,Delhi,Bakery Items,Pastries,Frozen,24.9,7.0,38.6,10.9,100.3
+Manoj Tiwari,9954021618,Ahmedabad,Bakery Items,Cookies,Frozen,7.4,15.5,63.3,18.7,86.9
+Rohit Joshi,9988445520,Hyderabad,Cooked Meal,Dal and Roti,Open Air,41.9,42.0,30.3,23.9,0.0
+Ramesh Patel,9272552610,Surat,Packaged Food,Dry Fruits,Refrigerated,19.1,18.2,91.0,4.6,93.3
+Suresh Kumar,9191355424,Mumbai,Raw Fruits,Bananas,Refrigerated,19.4,10.8,57.0,11.0,38.5
+Amit Verma,9555094650,Delhi,Packaged Food,Biscuits,Refrigerated,24.2,32.5,56.2,10.3,85.9
+Vikram Mehta,9418019332,Ahmedabad,Bakery Items,Pastries,Refrigerated,22.8,23.7,55.4,7.3,43.7
+Arjun Singh,9857206505,Chennai,Packaged Food,Noodles,Refrigerated,49.7,8.0,34.5,4.8,104.0
+Amit Verma,9565856742,Kolkata,Dairy Products,Buttermilk,Refrigerated,27.7,17.2,71.5,1.6,36.3
+Ramesh Patel,9748870905,Mumbai,Dairy Products,Paneer,Refrigerated,5.3,18.6,77.6,21.3,18.8
+Meera Nair,9597653800,Kolkata,Dairy Products,Paneer,Refrigerated,30.7,32.2,73.9,10.1,23.1
+Anita Desai,9808496411,Chennai,Raw Vegetables,Root Vegetables,Refrigerated,8.4,2.8,39.0,11.9,35.5
+Deepa Nair,9585775494,Ahmedabad,Cooked Meal,Poha,Refrigerated,2.5,12.8,67.6,22.0,16.5
+Anita Desai,9529662408,Pune,Raw Vegetables,Tomatoes and Onions,Refrigerated,48.6,22.7,67.0,18.6,21.6
+Pooja Iyer,9629561415,Kolkata,Dairy Products,Curd / Yogurt,Open Air,38.9,12.8,86.4,3.1,6.1
+Ramesh Patel,9956634123,Mumbai,Cooked Meal,Rice and Curry,Open Air,49.0,27.1,54.6,13.6,0.0
+Pooja Iyer,9447454369,Bangalore,Raw Fruits,Citrus Fruits,Frozen,24.4,21.3,54.1,10.6,88.4
+Rohit Joshi,9509783328,Jaipur,Cooked Meal,Biryani,Refrigerated,27.1,16.5,70.2,19.1,18.4
+Arjun Singh,9372981039,Delhi,Raw Fruits,Mangoes,Open Air,9.2,40.0,71.1,17.4,0.0
+Priya Sharma,9618910454,Pune,Dairy Products,Milk,Open Air,13.1,27.3,60.5,16.6,0.0
+Amit Verma,9361917078,Kolkata,Dairy Products,Buttermilk,Open Air,42.1,7.2,58.8,8.2,5.2
+Priya Sharma,9825167677,Hyderabad,Cooked Meal,Dal and Roti,Frozen,18.5,24.4,62.1,19.3,71.2
+Meera Nair,9422909911,Delhi,Bakery Items,Pastries,Refrigerated,41.5,33.2,86.0,1.3,42.9
+Rohit Joshi,9812631076,Bangalore,Raw Fruits,Mangoes,Frozen,35.7,30.3,60.0,3.8,89.5
+Sunita Kapoor,9492121003,Chennai,Raw Vegetables,Tomatoes and Onions,Refrigerated,9.7,8.9,91.1,8.1,33.1
+Amit Verma,9690804839,Jaipur,Packaged Food,Canned Goods,Refrigerated,25.9,40.9,62.8,1.8,90.0
+Pooja Iyer,9206179285,Ahmedabad,Raw Vegetables,Tomatoes and Onions,Refrigerated,34.2,20.0,91.7,5.6,32.4
+Sunita Kapoor,9689324250,Bangalore,Raw Vegetables,Mixed Vegetables,Refrigerated,12.5,8.4,84.1,19.9,21.8
+Vikram Mehta,9363038498,Bangalore,Packaged Food,Dry Fruits,Open Air,41.7,9.2,53.6,22.8,56.6
+Manoj Tiwari,9670916578,Chennai,Cooked Meal,Upma,Frozen,27.7,5.9,86.1,7.3,80.1
+Arjun Singh,9613653348,Surat,Raw Vegetables,Root Vegetables,Frozen,9.1,34.1,37.2,6.3,86.0
+Manoj Tiwari,9524831618,Chennai,Raw Vegetables,Root Vegetables,Refrigerated,29.6,6.9,90.1,6.7,34.1
+Arjun Singh,9146321408,Surat,Cooked Meal,Dal and Roti,Frozen,50.0,7.0,71.1,6.7,80.3
+Anita Desai,9363183577,Surat,Raw Vegetables,Root Vegetables,Frozen,8.4,36.0,33.5,0.9,88.8
+Kavya Reddy,9190053374,Pune,Raw Fruits,Apples,Refrigerated,41.0,15.8,71.9,22.2,28.9
+Amit Verma,9126063245,Pune,Packaged Food,Biscuits,Open Air,11.2,3.2,93.3,5.1,69.1
+Pooja Iyer,9273660954,Mumbai,Packaged Food,Dry Fruits,Refrigerated,39.3,4.1,34.5,10.1,98.1
+Manoj Tiwari,9197636744,Kolkata,Dairy Products,Paneer,Refrigerated,37.0,7.7,66.1,0.2,37.7
+Meera Nair,9862532878,Kolkata,Packaged Food,Dry Fruits,Open Air,15.7,10.5,78.6,20.6,56.7
+Priya Sharma,9576272473,Ahmedabad,Packaged Food,Noodles,Open Air,17.0,28.6,82.7,17.5,51.5
+Rekha Shah,9209174313,Kolkata,Cooked Meal,Khichdi,Refrigerated,39.8,8.3,56.9,22.7,19.1
+Deepa Nair,9913194107,Pune,Raw Vegetables,Mixed Vegetables,Open Air,23.6,6.8,43.3,18.8,3.9
+Meera Nair,9563390156,Mumbai,Raw Vegetables,Tomatoes and Onions,Refrigerated,36.8,32.6,32.8,7.5,30.6
+Sunita Kapoor,9966377394,Mumbai,Cooked Meal,Dal and Roti,Frozen,8.3,28.8,67.7,5.9,77.8
+Sunita Kapoor,9234987326,Surat,Raw Fruits,Apples,Frozen,42.8,19.4,59.4,16.7,81.7
+Manoj Tiwari,9726049887,Chennai,Raw Vegetables,Mixed Vegetables,Open Air,35.8,24.0,91.7,8.7,1.1
+Deepa Nair,9685878246,Ahmedabad,Dairy Products,Paneer,Frozen,45.4,14.5,33.9,13.6,79.6
+Ramesh Patel,9376406835,Surat,Bakery Items,Bread,Open Air,7.5,21.3,74.6,0.2,23.8
+Vikram Mehta,9371766524,Chennai,Raw Fruits,Mixed Fruits,Open Air,30.1,22.3,31.6,1.5,16.3
+Amit Verma,9136810847,Kolkata,Raw Vegetables,Root Vegetables,Refrigerated,30.4,17.5,41.1,12.8,33.2
+Arjun Singh,9939735171,Surat,Cooked Meal,Dal and Roti,Refrigerated,18.3,38.3,59.5,13.6,19.9
+Suresh Kumar,9776742877,Delhi,Bakery Items,Pastries,Refrigerated,23.5,2.6,59.6,18.0,41.0
+Rekha Shah,9698424036,Kolkata,Bakery Items,Cakes,Refrigerated,2.9,33.3,74.6,3.2,42.4
+Pooja Iyer,9548469222,Chennai,Cooked Meal,Biryani,Open Air,37.5,7.0,89.2,12.3,0.0
+Meera Nair,9788839404,Ahmedabad,Packaged Food,Canned Goods,Open Air,27.9,33.9,71.5,4.7,62.0
+Pooja Iyer,9271116174,Chennai,Cooked Meal,Khichdi,Refrigerated,3.8,26.6,92.0,2.2,28.0
+Sunita Kapoor,9123841962,Surat,Cooked Meal,Poha,Refrigerated,34.4,35.7,87.3,9.9,17.6
+Kavya Reddy,9972141340,Surat,Cooked Meal,Poha,Refrigerated,23.9,5.9,68.0,3.9,32.3
+Anita Desai,9928299788,Bangalore,Cooked Meal,Upma,Open Air,2.7,24.4,84.2,5.3,0.0
+Priya Sharma,9430626207,Ahmedabad,Bakery Items,Cookies,Refrigerated,48.5,22.0,71.8,7.6,47.0
+Vikram Mehta,9524623942,Hyderabad,Packaged Food,Biscuits,Open Air,47.5,30.2,35.1,6.2,69.5
+Kavya Reddy,9270731194,Kolkata,Raw Vegetables,Leafy Greens,Open Air,26.1,23.4,78.1,2.1,8.5
+Vikram Mehta,9936594930,Mumbai,Packaged Food,Dry Fruits,Refrigerated,5.6,23.6,36.2,2.2,98.1
+Ramesh Patel,9792440149,Ahmedabad,Bakery Items,Cookies,Open Air,38.0,19.2,68.6,4.6,21.0
+Suresh Kumar,9660355099,Mumbai,Bakery Items,Pastries,Open Air,25.1,14.4,75.7,1.2,24.9
+Manoj Tiwari,9871795521,Ahmedabad,Cooked Meal,Khichdi,Refrigerated,15.8,21.3,34.3,15.0,23.7
+Manoj Tiwari,9634096553,Ahmedabad,Raw Vegetables,Leafy Greens,Refrigerated,25.1,6.7,45.0,6.9,40.0
+Sunita Kapoor,9349625132,Chennai,Cooked Meal,Upma,Refrigerated,26.6,40.5,89.5,6.7,21.8
+Anita Desai,9295995197,Ahmedabad,Raw Vegetables,Tomatoes and Onions,Open Air,28.6,30.6,70.1,8.0,0.0
+Deepa Nair,9672964792,Bangalore,Cooked Meal,Rice and Curry,Open Air,22.6,40.1,46.0,15.9,0.0
+Amit Verma,9553094388,Hyderabad,Raw Fruits,Apples,Open Air,30.7,11.1,74.9,20.9,1.9
+Deepa Nair,9621669253,Surat,Raw Vegetables,Leafy Greens,Open Air,46.0,37.2,68.8,18.2,0.0
+Kavya Reddy,9987059227,Jaipur,Cooked Meal,Biryani,Refrigerated,18.8,34.4,62.6,17.5,13.6
+Vikram Mehta,9330519835,Mumbai,Cooked Meal,Upma,Frozen,36.6,29.1,93.5,11.6,69.1
+Arjun Singh,9901312299,Surat,Raw Vegetables,Root Vegetables,Refrigerated,44.8,27.0,74.4,16.7,20.9
+Ramesh Patel,9815154771,Jaipur,Cooked Meal,Rice and Curry,Refrigerated,23.3,14.7,54.4,13.3,28.7
+Arjun Singh,9712286237,Hyderabad,Raw Vegetables,Leafy Greens,Refrigerated,22.7,34.7,82.0,5.2,30.1
+Anita Desai,9672434365,Hyderabad,Cooked Meal,Biryani,Refrigerated,30.5,22.1,87.5,5.0,28.5
+Amit Verma,9268973642,Mumbai,Cooked Meal,Rice and Curry,Refrigerated,30.0,4.8,38.1,7.1,36.1
+Amit Verma,9419309439,Mumbai,Raw Vegetables,Leafy Greens,Refrigerated,40.5,14.5,43.0,21.9,25.9
+Kavya Reddy,9346703609,Hyderabad,Raw Fruits,Bananas,Refrigerated,24.3,39.4,44.1,13.1,31.4
+Pooja Iyer,9624363766,Jaipur,Cooked Meal,Dal and Roti,Open Air,49.8,36.0,74.9,17.6,0.0
+Ramesh Patel,9727457371,Ahmedabad,Cooked Meal,Poha,Refrigerated,3.9,41.3,69.2,8.3,19.5
+Rekha Shah,9556545752,Kolkata,Cooked Meal,Rice and Curry,Frozen,1.2,27.1,70.2,9.8,72.5
+Amit Verma,9392072678,Delhi,Bakery Items,Pastries,Open Air,32.4,11.9,91.2,3.0,22.9
+Amit Verma,9773573053,Surat,Raw Vegetables,Mixed Vegetables,Open Air,15.6,8.5,80.4,4.1,6.9
+Kavya Reddy,9572669408,Chennai,Raw Fruits,Mangoes,Refrigerated,12.8,9.5,38.3,19.9,33.5
+Sunita Kapoor,9195057280,Surat,Bakery Items,Cakes,Refrigerated,16.3,2.8,52.6,14.0,50.3
+Rohit Joshi,9734324250,Chennai,Cooked Meal,Khichdi,Refrigerated,13.5,17.6,58.3,8.1,28.7
+Ramesh Patel,9860672189,Jaipur,Dairy Products,Curd / Yogurt,Refrigerated,2.5,9.7,55.7,19.3,24.4
+Arjun Singh,9102235000,Chennai,Raw Fruits,Apples,Open Air,48.6,18.5,73.5,5.9,13.5
+Anita Desai,9392121203,Mumbai,Cooked Meal,Poha,Refrigerated,11.8,39.4,88.0,23.4,3.9
+Amit Verma,9540529868,Kolkata,Raw Vegetables,Mixed Vegetables,Refrigerated,37.0,19.2,49.9,8.3,32.1
+Amit Verma,9575584232,Kolkata,Packaged Food,Namkeen,Frozen,38.4,37.1,65.9,8.1,139.0
+Manoj Tiwari,9335283714,Mumbai,Raw Vegetables,Root Vegetables,Refrigerated,46.5,26.2,81.3,7.5,28.4
+Suresh Kumar,9129859174,Bangalore,Bakery Items,Bread,Open Air,2.5,11.9,57.1,2.9,24.3
+Sunita Kapoor,9807191493,Jaipur,Raw Vegetables,Root Vegetables,Open Air,43.7,16.2,40.9,2.7,13.8
+Amit Verma,9146159303,Bangalore,Packaged Food,Namkeen,Open Air,26.8,5.4,60.9,15.6,66.3
+Rohit Joshi,9246412954,Bangalore,Raw Vegetables,Tomatoes and Onions,Refrigerated,32.0,15.3,33.6,21.0,28.7
+Suresh Kumar,9819024776,Surat,Dairy Products,Milk,Open Air,32.6,29.1,91.3,19.0,0.0
+Manoj Tiwari,9926506464,Hyderabad,Raw Fruits,Apples,Refrigerated,41.2,4.9,34.9,3.4,49.6
+Priya Sharma,9614817842,Surat,Cooked Meal,Khichdi,Refrigerated,17.3,10.2,58.5,13.1,25.4
+Sunita Kapoor,9183375337,Hyderabad,Cooked Meal,Rice and Curry,Open Air,36.9,17.3,64.4,2.5,2.5
+Anita Desai,9476304299,Delhi,Cooked Meal,Upma,Open Air,26.9,41.3,94.0,1.1,0.0
+Vikram Mehta,9928540878,Chennai,Cooked Meal,Dal and Roti,Open Air,39.9,33.4,40.8,15.8,0.0
+Ramesh Patel,9822804538,Hyderabad,Cooked Meal,Rice and Curry,Frozen,49.5,31.3,37.4,12.8,74.6
+Kavya Reddy,9414404213,Mumbai,Packaged Food,Dry Fruits,Open Air,10.8,6.6,30.6,2.0,77.0
+Anita Desai,9180705119,Surat,Raw Fruits,Bananas,Refrigerated,49.7,33.2,40.1,0.8,44.3
+Rekha Shah,9349546199,Jaipur,Packaged Food,Namkeen,Frozen,5.4,33.4,43.5,23.8,131.6
+Ramesh Patel,9971959784,Chennai,Bakery Items,Cookies,Refrigerated,1.1,26.0,71.0,0.7,50.6
+Suresh Kumar,9760721331,Delhi,Raw Fruits,Citrus Fruits,Frozen,3.2,41.6,44.3,10.7,83.2
+Pooja Iyer,9588035440,Hyderabad,Packaged Food,Namkeen,Refrigerated,17.7,15.0,31.3,12.1,95.4
+Kavya Reddy,9378710077,Delhi,Packaged Food,Dry Fruits,Frozen,32.0,39.7,83.7,2.8,139.8
+Meera Nair,9116816569,Jaipur,Raw Vegetables,Root Vegetables,Open Air,4.4,38.6,53.8,4.1,3.4
+Arjun Singh,9107654909,Bangalore,Cooked Meal,Rice and Curry,Open Air,1.3,2.5,53.0,8.4,5.3
+Priya Sharma,9943120422,Kolkata,Cooked Meal,Upma,Refrigerated,46.9,20.0,49.7,18.3,20.7
+Sunita Kapoor,9318520688,Jaipur,Cooked Meal,Biryani,Frozen,41.3,41.1,93.4,12.2,66.8
+Amit Verma,9736028516,Pune,Cooked Meal,Dal and Roti,Frozen,40.6,6.1,41.1,15.3,81.3
+Pooja Iyer,9249638768,Jaipur,Cooked Meal,Khichdi,Open Air,44.3,23.9,88.4,23.6,0.0
+Manoj Tiwari,9258428240,Delhi,Dairy Products,Milk,Open Air,35.3,41.2,80.5,18.4,0.0
+Rekha Shah,9172073914,Mumbai,Packaged Food,Biscuits,Frozen,6.1,24.2,35.0,10.4,143.6
+Pooja Iyer,9570575216,Surat,Cooked Meal,Poha,Open Air,20.6,9.6,94.1,10.7,2.4
+Anita Desai,9111506305,Mumbai,Cooked Meal,Dal and Roti,Refrigerated,36.4,25.3,47.6,14.9,20.1
+Priya Sharma,9791648731,Delhi,Cooked Meal,Poha,Frozen,14.7,10.2,36.4,16.0,77.2
+Vikram Mehta,9321099573,Surat,Raw Vegetables,Mixed Vegetables,Refrigerated,34.7,22.8,83.9,12.0,28.8
+Deepa Nair,9241951830,Pune,Raw Vegetables,Leafy Greens,Refrigerated,2.2,5.0,75.9,15.5,29.7
+Ramesh Patel,9223035620,Kolkata,Dairy Products,Milk,Refrigerated,16.0,26.2,70.1,0.6,34.2
+Ramesh Patel,9508327903,Chennai,Raw Vegetables,Tomatoes and Onions,Open Air,27.9,22.7,40.1,10.3,5.2
+Anita Desai,9779746784,Delhi,Dairy Products,Curd / Yogurt,Frozen,32.0,31.6,61.1,6.7,78.3
+Rohit Joshi,9677034624,Hyderabad,Bakery Items,Cakes,Refrigerated,29.3,27.2,80.7,3.1,43.9
+Rohit Joshi,9876124029,Delhi,Cooked Meal,Upma,Frozen,35.2,24.0,49.7,2.4,82.5
+Amit Verma,9722318721,Delhi,Packaged Food,Namkeen,Open Air,1.3,29.6,50.3,14.5,57.8
+Rekha Shah,9232863028,Surat,Raw Fruits,Mixed Fruits,Frozen,5.9,7.8,30.2,12.6,94.2
+Meera Nair,9949472217,Ahmedabad,Raw Vegetables,Leafy Greens,Refrigerated,43.6,25.8,41.3,6.1,33.8
+Arjun Singh,9327174085,Jaipur,Raw Vegetables,Root Vegetables,Open Air,34.4,8.9,86.9,11.3,3.4
+Kavya Reddy,9498129398,Ahmedabad,Packaged Food,Biscuits,Open Air,6.5,39.0,58.7,11.8,55.0
+Vikram Mehta,9839316547,Pune,Raw Fruits,Mangoes,Refrigerated,42.3,4.7,94.0,4.7,44.8
+Amit Verma,9447262390,Hyderabad,Dairy Products,Milk,Refrigerated,12.9,19.2,55.7,15.7,25.8
+Priya Sharma,9149905866,Kolkata,Bakery Items,Cookies,Frozen,24.4,29.8,76.5,18.7,83.2
+Rohit Joshi,9613911991,Bangalore,Raw Fruits,Mangoes,Open Air,8.1,20.3,48.3,19.0,2.5
+Meera Nair,9328233509,Pune,Bakery Items,Cakes,Open Air,35.8,5.7,53.6,14.5,17.7
+Meera Nair,9605874711,Bangalore,Raw Fruits,Citrus Fruits,Refrigerated,33.7,24.1,42.4,12.3,39.0
+Rekha Shah,9668249203,Bangalore,Raw Fruits,Citrus Fruits,Refrigerated,11.3,27.7,52.6,1.5,45.9
+Anita Desai,9673505733,Kolkata,Raw Fruits,Mangoes,Refrigerated,43.3,30.2,65.6,6.9,34.3
+Vikram Mehta,9739196117,Mumbai,Cooked Meal,Biryani,Frozen,20.7,16.9,94.5,2.2,83.5
+Suresh Kumar,9253651082,Ahmedabad,Packaged Food,Canned Goods,Frozen,15.3,24.5,73.2,23.1,130.7
+Kavya Reddy,9385322750,Delhi,Raw Fruits,Bananas,Frozen,8.5,20.0,43.0,3.2,97.1
+Rekha Shah,9487791599,Chennai,Raw Vegetables,Root Vegetables,Refrigerated,14.0,28.9,32.9,3.6,38.1
+Arjun Singh,9307640719,Bangalore,Bakery Items,Pastries,Refrigerated,2.1,25.3,38.2,21.3,34.7
+Rekha Shah,9466371424,Hyderabad,Cooked Meal,Biryani,Refrigerated,29.6,23.0,66.6,22.7,16.3
+Rekha Shah,9747326920,Pune,Raw Fruits,Apples,Refrigerated,42.3,12.0,79.7,18.4,34.3
+Sunita Kapoor,9403998075,Mumbai,Packaged Food,Dry Fruits,Frozen,27.9,2.1,91.1,0.1,156.8
+Anita Desai,9135213498,Bangalore,Packaged Food,Biscuits,Open Air,11.7,9.0,31.0,0.0,74.9
+Kavya Reddy,9901090885,Mumbai,Raw Vegetables,Leafy Greens,Refrigerated,2.6,6.7,64.0,9.1,35.9
+Sunita Kapoor,9941009615,Mumbai,Dairy Products,Buttermilk,Open Air,11.5,20.0,60.6,3.4,1.7
+Sunita Kapoor,9275127900,Bangalore,Packaged Food,Canned Goods,Refrigerated,21.4,26.5,72.6,0.4,95.1
+Manoj Tiwari,9565397506,Surat,Cooked Meal,Biryani,Frozen,38.2,10.5,66.4,11.1,75.0
+Vikram Mehta,9490382227,Jaipur,Cooked Meal,Biryani,Refrigerated,10.2,39.6,74.7,22.6,9.4
+Manoj Tiwari,9426241019,Hyderabad,Raw Fruits,Mixed Fruits,Open Air,36.3,2.3,72.8,7.8,16.2
+Vikram Mehta,9862633146,Delhi,Raw Vegetables,Root Vegetables,Frozen,43.5,32.9,37.6,15.9,76.9
+Amit Verma,9171244178,Delhi,Cooked Meal,Rice and Curry,Refrigerated,23.2,27.0,82.0,15.7,15.7
+Priya Sharma,9151939266,Hyderabad,Raw Fruits,Mangoes,Open Air,41.3,16.9,38.0,6.0,16.9
+Meera Nair,9355555070,Surat,Raw Vegetables,Mixed Vegetables,Open Air,28.2,4.0,75.4,15.6,1.0
+Kavya Reddy,9523767187,Delhi,Raw Fruits,Mangoes,Open Air,32.2,27.1,57.0,5.1,10.1
+Anita Desai,9723512415,Mumbai,Raw Vegetables,Leafy Greens,Open Air,26.8,17.4,63.4,2.9,8.0
+Amit Verma,9513075142,Kolkata,Raw Fruits,Bananas,Frozen,23.7,39.5,88.7,16.8,75.5
+Deepa Nair,9848898099,Pune,Raw Vegetables,Leafy Greens,Refrigerated,12.5,23.7,87.8,2.7,32.9
+Rekha Shah,9918291176,Ahmedabad,Packaged Food,Namkeen,Frozen,15.9,39.6,83.2,23.9,124.0
+Ramesh Patel,9920071328,Delhi,Cooked Meal,Poha,Refrigerated,15.2,10.8,63.2,4.4,33.9
+Anita Desai,9733816999,Hyderabad,Packaged Food,Biscuits,Open Air,28.6,31.0,77.9,14.3,57.2
+Priya Sharma,9687273855,Kolkata,Raw Vegetables,Mixed Vegetables,Refrigerated,6.9,26.7,63.3,9.9,32.4
+Arjun Singh,9176241446,Bangalore,Dairy Products,Buttermilk,Open Air,45.9,31.6,86.5,3.0,0.0
+Pooja Iyer,9901999185,Jaipur,Raw Fruits,Bananas,Refrigerated,36.3,10.6,56.2,0.7,49.3
+Pooja Iyer,9476712039,Hyderabad,Bakery Items,Bread,Frozen,20.7,28.6,93.1,14.9,86.5
+Meera Nair,9690647936,Mumbai,Raw Fruits,Bananas,Refrigerated,8.8,21.9,90.6,19.4,23.8
+Pooja Iyer,9854583306,Jaipur,Cooked Meal,Poha,Refrigerated,44.2,31.7,78.2,20.2,11.8
+Pooja Iyer,9491127003,Pune,Dairy Products,Paneer,Open Air,41.4,15.1,48.2,11.6,0.7
+Ramesh Patel,9587365080,Pune,Raw Vegetables,Tomatoes and Onions,Open Air,36.4,37.6,38.6,18.7,0.0
+Rohit Joshi,9997955761,Surat,Raw Vegetables,Leafy Greens,Open Air,14.3,5.4,85.6,16.1,0.9
+Manoj Tiwari,9850303382,Chennai,Cooked Meal,Rice and Curry,Refrigerated,20.7,34.3,40.7,17.4,17.3
+Arjun Singh,9278017694,Surat,Raw Fruits,Mangoes,Open Air,6.0,36.5,85.5,11.8,0.0
+Manoj Tiwari,9646918365,Kolkata,Raw Fruits,Mangoes,Refrigerated,10.3,34.7,61.9,15.2,29.0
+Vikram Mehta,9940887593,Jaipur,Raw Vegetables,Leafy Greens,Refrigerated,39.4,22.5,56.4,19.3,23.0
+Sunita Kapoor,9134109026,Chennai,Dairy Products,Milk,Refrigerated,36.0,19.5,88.7,9.5,21.0
+Rohit Joshi,9787126267,Bangalore,Cooked Meal,Khichdi,Open Air,30.1,41.9,69.3,19.3,0.0
+Manoj Tiwari,9851425679,Mumbai,Raw Vegetables,Tomatoes and Onions,Open Air,44.9,11.2,67.5,14.2,2.7
+Anita Desai,9388717145,Jaipur,Raw Vegetables,Root Vegetables,Frozen,29.6,23.9,66.3,4.0,89.0
+Anita Desai,9337085688,Surat,Cooked Meal,Upma,Refrigerated,23.9,28.8,54.1,0.6,27.1
+Manoj Tiwari,9171450611,Ahmedabad,Raw Vegetables,Leafy Greens,Refrigerated,17.7,30.0,81.1,8.7,26.4
+Rekha Shah,9227348283,Chennai,Packaged Food,Namkeen,Open Air,47.1,10.2,46.4,13.1,66.6
+Manoj Tiwari,9146510960,Chennai,Raw Fruits,Mixed Fruits,Frozen,5.1,28.2,91.0,20.2,77.9
+Pooja Iyer,9499873327,Mumbai,Cooked Meal,Biryani,Refrigerated,46.6,34.7,88.1,3.1,23.5
+Vikram Mehta,9732286859,Delhi,Raw Vegetables,Mixed Vegetables,Refrigerated,41.5,4.0,51.9,19.2,29.0
+Priya Sharma,9350368452,Pune,Cooked Meal,Khichdi,Frozen,7.4,38.5,77.4,20.7,64.3
+Kavya Reddy,9746040612,Pune,Dairy Products,Paneer,Open Air,28.7,3.2,67.3,3.6,10.9
+Rohit Joshi,9669668767,Ahmedabad,Cooked Meal,Biryani,Refrigerated,43.5,16.2,51.9,20.4,21.2
+Rohit Joshi,9671666426,Kolkata,Raw Fruits,Bananas,Refrigerated,29.0,2.6,94.3,23.8,27.9
+Manoj Tiwari,9910490870,Kolkata,Bakery Items,Bread,Open Air,45.5,5.1,31.6,17.4,19.4
+Suresh Kumar,9482380040,Bangalore,Raw Fruits,Bananas,Frozen,47.2,38.4,46.4,18.8,75.3
+Arjun Singh,9224001512,Jaipur,Bakery Items,Cakes,Refrigerated,21.7,16.2,63.8,23.9,35.7
+Meera Nair,9526101858,Hyderabad,Cooked Meal,Rice and Curry,Refrigerated,19.5,19.0,63.9,14.5,22.2
+Arjun Singh,9960530322,Delhi,Packaged Food,Biscuits,Open Air,46.9,10.6,68.3,7.4,68.3
+Kavya Reddy,9515156431,Surat,Raw Fruits,Mixed Fruits,Open Air,34.1,25.9,78.9,20.1,0.0
+Anita Desai,9731833730,Hyderabad,Packaged Food,Noodles,Refrigerated,6.7,25.8,70.5,14.7,82.2
+Manoj Tiwari,9556659347,Hyderabad,Cooked Meal,Poha,Refrigerated,3.1,16.9,69.0,13.9,23.1
+Anita Desai,9688781719,Chennai,Cooked Meal,Rice and Curry,Open Air,28.7,15.3,33.5,6.1,6.2
+Anita Desai,9763607349,Ahmedabad,Cooked Meal,Poha,Refrigerated,46.6,37.4,54.5,18.2,16.0
+Suresh Kumar,9228314487,Pune,Packaged Food,Biscuits,Refrigerated,42.4,17.3,45.1,2.0,101.8
+Anita Desai,9691718048,Bangalore,Dairy Products,Curd / Yogurt,Open Air,34.1,21.7,47.2,22.2,0.0
+Kavya Reddy,9710021271,Kolkata,Packaged Food,Biscuits,Refrigerated,7.8,13.3,66.0,7.8,93.5
+Amit Verma,9533484403,Ahmedabad,Cooked Meal,Khichdi,Open Air,13.5,33.5,43.0,3.1,2.6
+Vikram Mehta,9461378378,Chennai,Dairy Products,Paneer,Frozen,43.9,17.9,49.1,10.6,79.4
+Deepa Nair,9897296240,Surat,Raw Vegetables,Root Vegetables,Refrigerated,10.0,22.5,45.4,1.0,41.9
+Meera Nair,9794190023,Bangalore,Raw Vegetables,Leafy Greens,Open Air,14.6,12.1,91.7,16.4,0.0
+Manoj Tiwari,9251786915,Chennai,Cooked Meal,Rice and Curry,Refrigerated,7.4,41.5,91.4,21.7,7.0
+Rekha Shah,9738035365,Pune,Packaged Food,Dry Fruits,Refrigerated,34.1,13.7,69.6,20.1,86.4
+Kavya Reddy,9825799015,Pune,Cooked Meal,Dal and Roti,Refrigerated,47.3,32.8,90.1,3.1,26.5
+Pooja Iyer,9557109331,Pune,Raw Fruits,Apples,Refrigerated,14.2,19.1,81.1,3.0,43.1
+Amit Verma,9446546429,Ahmedabad,Dairy Products,Buttermilk,Refrigerated,24.3,10.2,68.3,19.5,21.0
+Meera Nair,9139501026,Ahmedabad,Cooked Meal,Rice and Curry,Open Air,32.1,34.0,30.4,22.2,0.0
+Kavya Reddy,9625200495,Kolkata,Raw Fruits,Apples,Open Air,50.0,15.3,80.2,11.1,7.0
+Amit Verma,9535816957,Kolkata,Cooked Meal,Poha,Open Air,6.1,36.6,75.7,12.0,0.0
+Anita Desai,9916616920,Surat,Raw Vegetables,Leafy Greens,Refrigerated,25.4,38.6,70.0,7.6,24.8
+Rekha Shah,9802234722,Bangalore,Raw Vegetables,Leafy Greens,Frozen,19.9,36.4,79.4,21.5,67.8
+Vikram Mehta,9121739356,Mumbai,Raw Vegetables,Root Vegetables,Refrigerated,43.4,3.4,63.3,15.5,30.8
+Manoj Tiwari,9245689489,Mumbai,Raw Fruits,Citrus Fruits,Open Air,24.3,33.5,75.8,6.9,8.4
+Rohit Joshi,9790665343,Chennai,Raw Vegetables,Root Vegetables,Refrigerated,6.4,18.5,90.8,7.2,33.6
+Arjun Singh,9337785965,Pune,Raw Fruits,Bananas,Frozen,32.1,36.9,54.4,21.4,76.7
+Sunita Kapoor,9309310033,Bangalore,Packaged Food,Noodles,Refrigerated,38.8,27.5,76.0,0.3,96.2
+Deepa Nair,9924183605,Hyderabad,Raw Fruits,Apples,Frozen,1.1,35.3,60.9,7.7,88.4
+Vikram Mehta,9952225186,Ahmedabad,Raw Fruits,Mangoes,Open Air,43.1,22.0,73.8,13.3,7.4
+Rohit Joshi,9752668623,Jaipur,Raw Fruits,Citrus Fruits,Open Air,10.1,23.4,79.6,3.6,12.2
+Priya Sharma,9855593187,Delhi,Raw Vegetables,Leafy Greens,Frozen,28.1,7.8,33.0,2.2,95.7
+Manoj Tiwari,9177633091,Surat,Raw Vegetables,Root Vegetables,Refrigerated,21.4,33.4,72.0,19.6,20.3
+Kavya Reddy,9423839252,Pune,Dairy Products,Curd / Yogurt,Refrigerated,36.3,18.8,44.7,21.5,17.3
+Priya Sharma,9868037679,Pune,Raw Fruits,Mixed Fruits,Refrigerated,19.2,22.0,73.6,19.8,29.8
+Rohit Joshi,9600229623,Pune,Cooked Meal,Biryani,Frozen,43.6,33.4,60.4,21.6,63.4
+Vikram Mehta,9742668415,Ahmedabad,Raw Vegetables,Leafy Greens,Refrigerated,36.8,26.0,80.3,13.3,25.1
+Kavya Reddy,9526161286,Ahmedabad,Raw Vegetables,Root Vegetables,Refrigerated,32.7,10.0,38.0,19.5,31.2
+Manoj Tiwari,9776942224,Delhi,Bakery Items,Cakes,Refrigerated,40.0,25.6,70.7,9.2,41.1
+Pooja Iyer,9349369215,Hyderabad,Cooked Meal,Rice and Curry,Refrigerated,37.9,18.3,48.1,16.0,24.1
+Sunita Kapoor,9393383200,Bangalore,Cooked Meal,Upma,Refrigerated,2.8,20.8,85.4,23.7,14.3
+Anita Desai,9282708911,Pune,Raw Vegetables,Root Vegetables,Frozen,20.3,3.1,90.3,5.4,89.9
+Kavya Reddy,9502330059,Mumbai,Raw Vegetables,Tomatoes and Onions,Frozen,46.6,10.4,94.8,9.4,84.4
+Pooja Iyer,9137856186,Kolkata,Dairy Products,Paneer,Frozen,7.2,13.2,81.7,11.5,78.5
+Manoj Tiwari,9605585522,Mumbai,Cooked Meal,Khichdi,Open Air,37.1,30.5,79.0,3.3,0.0
+Manoj Tiwari,9685544149,Chennai,Dairy Products,Buttermilk,Refrigerated,48.8,2.5,44.0,1.9,39.3
+Kavya Reddy,9165293686,Mumbai,Cooked Meal,Poha,Refrigerated,3.6,18.4,51.8,19.9,18.9
+Vikram Mehta,9101983509,Chennai,Dairy Products,Curd / Yogurt,Refrigerated,34.4,39.0,60.3,23.4,9.2
+Pooja Iyer,9485992349,Jaipur,Cooked Meal,Biryani,Refrigerated,23.9,6.5,80.3,9.7,26.6
+Vikram Mehta,9714600044,Kolkata,Cooked Meal,Poha,Frozen,29.4,22.7,89.5,2.1,77.0
+Amit Verma,9710085301,Mumbai,Packaged Food,Noodles,Refrigerated,5.2,33.5,42.3,1.6,96.9
+Rohit Joshi,9770439175,Jaipur,Bakery Items,Cookies,Refrigerated,3.1,39.7,90.0,21.4,29.0
+Ramesh Patel,9663236122,Surat,Dairy Products,Curd / Yogurt,Open Air,33.7,31.9,75.2,11.1,0.0
+Kavya Reddy,9891967770,Bangalore,Raw Fruits,Mixed Fruits,Refrigerated,41.3,30.8,69.7,7.7,37.4
+Deepa Nair,9292463073,Jaipur,Bakery Items,Pastries,Refrigerated,39.3,35.1,43.0,11.4,42.1
+Manoj Tiwari,9529833492,Bangalore,Cooked Meal,Rice and Curry,Refrigerated,27.6,19.8,33.6,7.6,28.5
+Arjun Singh,9111326237,Mumbai,Bakery Items,Cookies,Open Air,5.9,34.2,67.0,11.7,7.9
+Kavya Reddy,9723214176,Hyderabad,Raw Vegetables,Mixed Vegetables,Open Air,34.7,2.3,72.3,20.6,1.4
+Rohit Joshi,9430299675,Jaipur,Packaged Food,Biscuits,Refrigerated,12.9,39.0,43.7,14.2,84.4
+Rekha Shah,9825523310,Kolkata,Dairy Products,Milk,Open Air,45.6,19.7,66.2,16.7,0.0
+Rekha Shah,9590345952,Mumbai,Packaged Food,Namkeen,Open Air,42.1,24.1,85.7,8.8,60.0
+Meera Nair,9938562244,Pune,Raw Fruits,Bananas,Open Air,35.8,12.2,84.3,17.7,4.5
+Deepa Nair,9232166290,Ahmedabad,Raw Vegetables,Tomatoes and Onions,Open Air,47.5,31.7,90.3,16.0,0.0
+Manoj Tiwari,9409255683,Jaipur,Dairy Products,Milk,Open Air,2.5,5.1,53.8,2.9,5.8
+Priya Sharma,9204436258,Kolkata,Cooked Meal,Dal and Roti,Refrigerated,37.1,36.9,50.7,13.7,18.3
+Manoj Tiwari,9179688895,Surat,Bakery Items,Cookies,Refrigerated,17.2,35.1,78.7,6.2,40.2
+Amit Verma,9724798768,Pune,Packaged Food,Namkeen,Frozen,45.4,10.6,58.0,19.3,139.6
+Anita Desai,9287276799,Surat,Cooked Meal,Biryani,Refrigerated,14.1,34.4,35.7,10.2,26.2
+Pooja Iyer,9860684560,Mumbai,Packaged Food,Namkeen,Refrigerated,36.5,33.5,48.4,23.9,78.1
+Manoj Tiwari,9918013403,Ahmedabad,Raw Fruits,Apples,Open Air,44.0,27.3,57.2,2.2,14.8
+Ramesh Patel,9975866588,Jaipur,Packaged Food,Noodles,Open Air,3.0,16.9,49.0,18.7,61.0
+Sunita Kapoor,9226960685,Jaipur,Packaged Food,Dry Fruits,Refrigerated,20.5,12.9,51.6,16.2,90.0
+Rekha Shah,9808087156,Hyderabad,Cooked Meal,Poha,Open Air,38.4,11.3,49.1,18.4,0.0
+Sunita Kapoor,9673352453,Hyderabad,Raw Fruits,Apples,Refrigerated,23.3,14.7,32.7,7.4,42.1
+Sunita Kapoor,9616077666,Mumbai,Bakery Items,Cookies,Refrigerated,14.1,38.1,71.4,11.8,34.3
+Vikram Mehta,9166385640,Mumbai,Raw Vegetables,Tomatoes and Onions,Refrigerated,11.8,5.1,68.8,19.1,29.4
+Sunita Kapoor,9972186916,Ahmedabad,Raw Fruits,Mangoes,Open Air,7.4,35.2,72.5,5.6,10.0
+Anita Desai,9865872407,Hyderabad,Raw Vegetables,Root Vegetables,Refrigerated,43.0,16.0,42.5,5.4,38.3
+Amit Verma,9446819932,Kolkata,Raw Vegetables,Root Vegetables,Refrigerated,29.2,22.9,49.2,13.2,27.8
+Priya Sharma,9865295088,Kolkata,Raw Fruits,Mixed Fruits,Open Air,4.7,33.8,70.3,12.6,5.9
+Sunita Kapoor,9326623789,Ahmedabad,Raw Fruits,Citrus Fruits,Refrigerated,19.7,37.4,69.0,6.8,33.0
+Deepa Nair,9410493790,Kolkata,Cooked Meal,Upma,Refrigerated,19.0,15.8,62.9,7.2,29.8
+Kavya Reddy,9542422240,Chennai,Packaged Food,Biscuits,Frozen,9.9,20.5,52.8,6.7,149.6
+Deepa Nair,9423609715,Bangalore,Cooked Meal,Poha,Open Air,22.3,18.6,89.3,18.5,0.0
+Kavya Reddy,9290906558,Ahmedabad,Cooked Meal,Upma,Frozen,17.3,2.5,52.1,15.6,78.4
+Vikram Mehta,9339216892,Ahmedabad,Cooked Meal,Poha,Refrigerated,17.7,13.8,59.6,20.0,18.9
+Anita Desai,9680240340,Delhi,Cooked Meal,Khichdi,Refrigerated,37.2,20.4,74.1,23.4,15.4
+Priya Sharma,9919956639,Pune,Raw Vegetables,Mixed Vegetables,Open Air,11.9,18.4,65.3,11.4,4.7
+Ramesh Patel,9534378710,Pune,Raw Fruits,Mixed Fruits,Refrigerated,32.5,30.9,52.5,1.6,42.3
+Rohit Joshi,9179348896,Chennai,Packaged Food,Biscuits,Open Air,29.0,17.4,58.3,1.2,75.4
+Priya Sharma,9387427839,Hyderabad,Cooked Meal,Dal and Roti,Refrigerated,28.8,21.6,81.6,7.1,25.7
+Rohit Joshi,9827965823,Mumbai,Dairy Products,Curd / Yogurt,Open Air,33.5,19.2,48.1,22.4,0.0
+Deepa Nair,9626936081,Mumbai,Packaged Food,Biscuits,Frozen,27.9,31.6,39.2,12.6,139.7
+Meera Nair,9343959576,Surat,Raw Vegetables,Root Vegetables,Refrigerated,44.1,36.5,50.4,6.5,35.0
+Rekha Shah,9721445097,Chennai,Bakery Items,Pastries,Refrigerated,34.1,23.3,85.2,9.6,43.6
+Rohit Joshi,9899528670,Ahmedabad,Bakery Items,Cookies,Open Air,27.8,33.6,35.8,14.4,10.6
+Amit Verma,9504642357,Chennai,Cooked Meal,Poha,Open Air,41.7,13.9,94.5,15.7,0.0
+Arjun Singh,9941941561,Chennai,Raw Vegetables,Mixed Vegetables,Refrigerated,30.7,23.7,65.2,3.7,37.9
+Amit Verma,9873166402,Chennai,Bakery Items,Cakes,Refrigerated,15.3,15.8,94.0,23.4,33.9
+Manoj Tiwari,9400910439,Pune,Packaged Food,Biscuits,Open Air,11.1,18.6,91.0,13.1,54.4
+Rekha Shah,9402434989,Chennai,Cooked Meal,Biryani,Refrigerated,8.5,31.3,59.4,3.3,29.3
+Rekha Shah,9517369879,Bangalore,Packaged Food,Dry Fruits,Frozen,45.1,37.3,42.9,21.4,132.4
+Kavya Reddy,9997299057,Mumbai,Dairy Products,Curd / Yogurt,Refrigerated,35.8,6.9,40.7,1.8,41.3
+Anita Desai,9593952287,Surat,Packaged Food,Namkeen,Refrigerated,46.9,27.4,45.6,21.8,82.2
+Suresh Kumar,9835055790,Bangalore,Packaged Food,Canned Goods,Frozen,30.6,25.3,76.2,23.9,130.1
+Vikram Mehta,9566634390,Surat,Dairy Products,Curd / Yogurt,Open Air,24.2,6.7,47.7,16.8,2.1
+Deepa Nair,9701656257,Delhi,Cooked Meal,Upma,Refrigerated,3.9,10.5,52.2,18.5,23.8
+Arjun Singh,9117882750,Surat,Cooked Meal,Poha,Frozen,33.9,14.4,59.2,8.1,81.7
+Rohit Joshi,9178725274,Mumbai,Raw Fruits,Bananas,Open Air,29.5,8.7,89.4,22.6,2.4
+Sunita Kapoor,9294521577,Mumbai,Bakery Items,Cookies,Refrigerated,49.5,11.7,42.3,12.7,46.9
+Anita Desai,9647063169,Chennai,Raw Vegetables,Mixed Vegetables,Refrigerated,12.7,12.7,30.3,17.6,32.0
+Arjun Singh,9411603161,Jaipur,Raw Fruits,Citrus Fruits,Refrigerated,27.0,15.4,33.9,22.2,35.6
+Vikram Mehta,9523783527,Delhi,Packaged Food,Biscuits,Refrigerated,32.9,32.0,88.8,23.4,74.0
+Kavya Reddy,9946176160,Ahmedabad,Raw Vegetables,Root Vegetables,Frozen,32.6,24.9,72.1,20.0,70.6
+Deepa Nair,9686784136,Kolkata,Packaged Food,Biscuits,Refrigerated,28.5,41.4,47.7,7.3,89.1
+Anita Desai,9969662506,Surat,Dairy Products,Milk,Open Air,39.1,18.6,41.5,23.2,0.0
+Vikram Mehta,9997265909,Jaipur,Raw Fruits,Mixed Fruits,Frozen,11.0,32.2,49.1,15.1,84.6
+Meera Nair,9570260911,Chennai,Raw Fruits,Mixed Fruits,Open Air,36.6,36.9,37.5,22.3,0.0
+Meera Nair,9326860070,Pune,Raw Vegetables,Root Vegetables,Refrigerated,31.4,29.2,91.2,16.2,22.5
+Amit Verma,9287225564,Ahmedabad,Raw Fruits,Apples,Refrigerated,44.9,18.5,81.0,7.4,42.9
+Amit Verma,9299759529,Hyderabad,Raw Vegetables,Mixed Vegetables,Refrigerated,42.5,32.1,60.1,8.9,30.7
+Vikram Mehta,9354954230,Jaipur,Raw Vegetables,Mixed Vegetables,Refrigerated,16.4,10.1,86.2,13.2,31.5
+Arjun Singh,9829203225,Pune,Raw Fruits,Citrus Fruits,Frozen,14.5,15.1,46.2,19.0,85.4
+Amit Verma,9358185058,Delhi,Cooked Meal,Biryani,Refrigerated,49.1,23.9,76.6,7.6,22.6
+Deepa Nair,9126658609,Chennai,Cooked Meal,Khichdi,Refrigerated,26.8,25.0,85.6,13.9,14.7
+Anita Desai,9602821784,Ahmedabad,Raw Fruits,Mangoes,Open Air,45.4,2.9,53.2,8.3,16.2
+Arjun Singh,9578947735,Ahmedabad,Raw Vegetables,Leafy Greens,Frozen,9.0,39.8,79.2,19.6,63.8
+Amit Verma,9801112844,Ahmedabad,Raw Vegetables,Mixed Vegetables,Frozen,32.5,29.9,49.2,11.2,82.1
+Ramesh Patel,9450444347,Delhi,Packaged Food,Namkeen,Refrigerated,40.7,21.8,49.4,1.8,98.4
+Rohit Joshi,9148715257,Surat,Packaged Food,Biscuits,Open Air,47.4,39.3,37.0,4.0,62.9
+Ramesh Patel,9122268806,Hyderabad,Cooked Meal,Khichdi,Open Air,17.5,19.6,58.6,1.5,5.3
+Pooja Iyer,9106512440,Delhi,Dairy Products,Buttermilk,Open Air,36.5,41.2,77.4,12.0,0.0
+Meera Nair,9649302307,Kolkata,Raw Vegetables,Root Vegetables,Open Air,27.4,22.5,91.1,2.6,6.9
+Kavya Reddy,9307426220,Hyderabad,Packaged Food,Canned Goods,Refrigerated,4.0,6.6,69.2,2.7,102.2
+Priya Sharma,9934400275,Mumbai,Raw Fruits,Citrus Fruits,Frozen,34.8,32.6,86.1,22.6,72.3
+Rohit Joshi,9744090176,Chennai,Bakery Items,Pastries,Refrigerated,34.8,29.2,83.5,20.9,29.7
+Meera Nair,9404688903,Delhi,Packaged Food,Dry Fruits,Open Air,46.6,32.9,41.3,10.9,61.7
+Arjun Singh,9967441151,Pune,Packaged Food,Noodles,Open Air,25.4,40.1,61.6,23.7,44.3
+Arjun Singh,9730431725,Hyderabad,Packaged Food,Dry Fruits,Open Air,12.3,33.1,37.6,0.0,70.7
+Arjun Singh,9296678031,Kolkata,Cooked Meal,Upma,Open Air,3.2,26.5,74.3,14.7,0.0
+Kavya Reddy,9318049165,Mumbai,Cooked Meal,Dal and Roti,Open Air,21.4,36.3,91.7,14.8,0.0
+Ramesh Patel,9701318347,Surat,Packaged Food,Noodles,Open Air,15.8,28.9,38.9,11.0,61.9
+Priya Sharma,9686766194,Pune,Raw Vegetables,Leafy Greens,Refrigerated,38.3,18.3,77.7,9.5,28.6
+Deepa Nair,9477936342,Hyderabad,Packaged Food,Biscuits,Frozen,18.4,37.4,71.1,10.9,135.9
+Amit Verma,9218613134,Chennai,Cooked Meal,Dal and Roti,Refrigerated,47.5,10.9,67.9,10.0,27.0
+Arjun Singh,9639374683,Pune,Raw Fruits,Bananas,Refrigerated,48.2,30.6,55.4,17.5,31.2
+Suresh Kumar,9438722145,Mumbai,Raw Vegetables,Mixed Vegetables,Frozen,31.4,37.3,53.1,3.2,85.3
+Pooja Iyer,9503649345,Pune,Raw Vegetables,Leafy Greens,Open Air,46.5,31.3,32.9,4.7,5.8
+Rohit Joshi,9909490207,Bangalore,Raw Fruits,Mangoes,Open Air,38.3,29.9,44.2,4.3,16.1
+Anita Desai,9436210646,Jaipur,Raw Fruits,Citrus Fruits,Frozen,27.8,32.1,31.0,6.3,93.4
+Amit Verma,9838846654,Surat,Raw Fruits,Citrus Fruits,Open Air,9.8,20.6,67.8,12.6,6.4
+Suresh Kumar,9254370901,Mumbai,Raw Vegetables,Leafy Greens,Refrigerated,23.5,37.0,36.9,2.7,32.3
+Priya Sharma,9435663154,Pune,Raw Vegetables,Root Vegetables,Refrigerated,28.5,10.1,86.7,20.8,22.9
+Kavya Reddy,9765898681,Jaipur,Packaged Food,Biscuits,Refrigerated,43.3,7.1,64.0,7.1,97.4
+Deepa Nair,9283157310,Jaipur,Cooked Meal,Rice and Curry,Refrigerated,24.6,13.4,75.5,3.9,32.0
+Deepa Nair,9256943484,Pune,Raw Fruits,Mangoes,Refrigerated,45.0,23.3,56.7,16.2,33.5
+Priya Sharma,9481966485,Chennai,Raw Fruits,Mixed Fruits,Open Air,34.0,22.4,66.4,0.9,17.4
+Anita Desai,9490125881,Bangalore,Packaged Food,Namkeen,Open Air,7.7,34.8,91.3,14.9,49.6
+Rohit Joshi,9574184249,Delhi,Raw Fruits,Bananas,Refrigerated,49.8,18.2,35.4,16.8,35.9
+Manoj Tiwari,9230997589,Bangalore,Dairy Products,Milk,Refrigerated,26.8,21.4,46.5,5.2,32.5
+Anita Desai,9101079600,Pune,Bakery Items,Pastries,Open Air,20.2,2.5,80.7,1.0,31.2
+Deepa Nair,9260409267,Surat,Raw Vegetables,Leafy Greens,Frozen,33.3,18.4,36.4,8.7,88.0
+Vikram Mehta,9266793897,Delhi,Cooked Meal,Biryani,Refrigerated,6.3,27.9,34.9,2.4,31.1
+Rohit Joshi,9411817029,Mumbai,Raw Vegetables,Leafy Greens,Frozen,32.2,2.6,53.5,2.8,95.8
+Priya Sharma,9328773646,Bangalore,Cooked Meal,Dal and Roti,Refrigerated,25.4,13.2,36.0,6.1,33.5
+Deepa Nair,9573265205,Pune,Raw Fruits,Bananas,Refrigerated,20.9,10.3,68.0,7.1,38.8
+Deepa Nair,9259267818,Bangalore,Bakery Items,Cookies,Refrigerated,47.7,3.7,44.7,12.7,49.0
+Arjun Singh,9645720763,Delhi,Cooked Meal,Biryani,Frozen,26.6,21.2,88.2,16.3,69.2
+Priya Sharma,9429214564,Kolkata,Cooked Meal,Biryani,Open Air,11.7,9.3,80.9,14.2,0.0
+Manoj Tiwari,9195534048,Hyderabad,Cooked Meal,Upma,Refrigerated,23.5,31.7,75.5,3.6,24.5
+Priya Sharma,9434444807,Bangalore,Packaged Food,Dry Fruits,Open Air,46.0,35.9,70.1,4.1,61.0
+Manoj Tiwari,9185871668,Mumbai,Raw Fruits,Citrus Fruits,Refrigerated,9.6,23.8,86.1,21.1,27.0
