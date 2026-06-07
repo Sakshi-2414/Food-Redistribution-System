@@ -140,6 +140,8 @@ npm run dev
 | PATCH| /notifications/:id/read | Mark one read |
 | POST | /notifications/mark-all-read | Mark all read |
 
+
+
 ---
 🚀 Key Features
 🥗 Food Donation Management – Donors can easily post surplus food details
