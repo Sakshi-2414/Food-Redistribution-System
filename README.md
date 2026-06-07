@@ -1,7 +1,50 @@
-# 🍱 FoodBridge v2 — AI Food Redistribution System
+# 🍱 FoodBridge — AI Food Redistribution System
 
-Full-stack application: React 18 frontend + Flask backend + SQLite database + your ML models.
+📌 Problem Statement
 
+Food wastage is a significant global issue, while millions of people still suffer from hunger and lack of access to basic nutrition. Restaurants, events, and households often generate surplus food that goes unused due to the absence of an efficient redistribution system.
+
+At the same time, NGOs and volunteers struggle to identify and collect available food in real-time. This gap between food donors and receivers leads to unnecessary waste and missed opportunities to help those in need.
+
+---
+💡 Proposed Solution
+
+The Food Redistribution System (Food Bridge) is an AI-powered platform designed to bridge the gap between food donors and NGOs.
+
+The platform enables:
+
+Donors to list surplus food
+NGOs to discover and claim available food
+Real-time coordination between stakeholders
+
+By digitizing the process, the system ensures faster communication, reduced food wastage, and efficient distribution to the right people at the right time.
+
+---
+🤖 AI/ML Integration
+
+This project incorporates AI concepts to enhance decision-making and efficiency:
+
+🔹 Smart Matching System
+
+Uses intelligent logic to match food donors with nearby NGOs based on:
+
+Location proximity
+Food quantity
+Urgency
+🔹 Demand Prediction (Conceptual / Extendable)
+
+Machine Learning models can be integrated to:
+
+Predict food demand in specific areas
+Identify high-need zones
+Optimize distribution routes
+🔹 Data-Driven Insights
+
+The system can analyze historical data to:
+
+Detect patterns in food wastage
+Improve resource allocation
+Support NGOs in planning operations
 ---
 
 ## 📁 Project Structure
@@ -78,20 +121,6 @@ npm run dev
 
 ---
 
-## 🤖 Your ML Models Integrated
-
-### Model 1 — Expiry Prediction
-- **File**: `src/train_expiry_model.py`
-- **Your exact code preserved** — `RandomForestRegressor`, `LabelEncoder`, MAE/R² eval
-- Columns: `Donor_Location`, `Food_Category`, `Food_Type`, `Storage_Type`, `Quantity_kg`, `Temperature_C`, `Humidity_Percent`, `Hours_Since_Prep`
-
-### Model 2 — NGO Matching
-- **File**: `src/predict.py → match_ngos()`
-- **Your exact algorithm**: availability check, food match, expiry buffer, location, quantity difference → score
-- Loads `ngo_matching_dataset.csv` directly (no extra pkl needed)
-- Returns top 5 matches sorted by score
-
----
 
 ## 🌐 API Endpoints
 
@@ -112,15 +141,48 @@ npm run dev
 | POST | /notifications/mark-all-read | Mark all read |
 
 ---
+🚀 Key Features
+🥗 Food Donation Management – Donors can easily post surplus food details
+🏢 NGO Dashboard – NGOs can view, accept, and manage food requests
+📍 Location-Based Matching – Connects nearby donors and NGOs
+🔄 Real-Time Updates – Ensures timely communication and coordination
+🔐 Authentication System – Secure login for different user roles
+📊 Scalable Architecture – Designed for future AI and analytics integration
 
-## ✅ All Requirements Completed
+---
+🌍 Impact
+Reduces food wastage
+Supports hunger relief initiatives
+Improves NGO efficiency
+Promotes sustainable practices
 
-- [x] Your expiry model code integrated verbatim
-- [x] Your NGO matching algorithm integrated verbatim  
-- [x] Donor dashboard: Contact + Location added, Urgency removed
-- [x] NGO dashboard: Contact added, Urgency removed, donor detail card/modal
-- [x] Notification system (polling every 10s, badge count, mark read)
-- [x] Bug fix: zero mock/dummy data — all from SQLite database
-- [x] Real-time data flow: Frontend → Flask API → SQLite → API → Dashboard
-- [x] Role-based routing + protected routes
-- [x] Clean modern card-based UI
+---
+🔮 Future Enhancements
+🤖 Advanced ML models for demand forecasting
+📱 Mobile application for better accessibility
+🗺️ Route optimization using AI
+🔔 Notification system for instant alerts
+📈 Dashboard analytics with visual insights
+
+----
+---
+
+## 👩‍💻 Author
+
+**Sakshi Joshi**
+Developed as part of an AI and ML learning journey. 
+Passionate about building AI-driven solutions that create real-world social impact.
+
+---
+
+## ⭐ Support
+
+If you found this project useful or inspiring:
+
+* ⭐ Star this repository
+* 🍴 Fork it to contribute
+* 📢 Share it with others
+
+Together, we can reduce food wastage and make a meaningful difference 🌍
+
+---
